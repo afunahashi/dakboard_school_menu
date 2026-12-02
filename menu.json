@@ -1,6 +1,6 @@
 {
   "weekLabel": "Nov 30 – Dec 4, 2026",
-  "updatedAt": "2026-11-30T20:56:50.115179-05:00",
+  "updatedAt": "2026-12-01T21:18:59.546291-05:00",
   "days": [
     {
       "iso": "2026-11-30",
@@ -69,13 +69,25 @@
           "note": ""
         },
         {
-          "name": "Very Berry Parfait",
+          "name": "Cheese Bosco Stick",
+          "note": ""
+        },
+        {
+          "name": "Pepperoni Bosco Stick",
+          "note": ""
+        },
+        {
+          "name": "Peach Parfait",
           "note": ""
         }
       ],
       "lunch": [
         {
           "name": "Popcorn Chicken",
+          "note": ""
+        },
+        {
+          "name": "Veggie Nuggets",
           "note": ""
         },
         {
