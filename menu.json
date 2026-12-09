@@ -1,6 +1,6 @@
 {
   "weekLabel": "Dec 7 – Dec 11, 2026",
-  "updatedAt": "2026-12-08T13:17:53.916197-05:00",
+  "updatedAt": "2026-12-09T06:15:08.212458-05:00",
   "days": [
     {
       "iso": "2026-12-07",
@@ -80,6 +80,18 @@
         },
         {
           "name": "Cheese Quesadilla",
+          "note": "Vegetarian"
+        },
+        {
+          "name": "Grilled Cheese Sandwich",
+          "note": "Vegetarian"
+        },
+        {
+          "name": "Chicken Tenders",
+          "note": "Vegetarian"
+        },
+        {
+          "name": "Garlic Bread",
           "note": "Vegetarian"
         },
         {
