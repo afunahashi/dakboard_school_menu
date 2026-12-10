@@ -1,6 +1,6 @@
 {
   "weekLabel": "Dec 7 – Dec 11, 2026",
-  "updatedAt": "2026-12-09T21:57:27.258444-05:00",
+  "updatedAt": "2026-12-10T17:35:24.486688-05:00",
   "days": [
     {
       "iso": "2026-12-07",
@@ -163,6 +163,14 @@
           "note": ""
         },
         {
+          "name": "Egg & Cheese Biscuit",
+          "note": ""
+        },
+        {
+          "name": "Breakfast Maple Beligan Waffle",
+          "note": ""
+        },
+        {
           "name": "Pumpkin Spice Parfait",
           "note": ""
         }
@@ -183,6 +191,18 @@
         {
           "name": "BBQ Veggie Nuggets",
           "note": "Vegetarian"
+        },
+        {
+          "name": "Mini Corn Dogs",
+          "note": "Vegetarian"
+        },
+        {
+          "name": "Pizza Crunchers",
+          "note": "Vegetarian"
+        },
+        {
+          "name": "Crispy Chicken Caesar Salad",
+          "note": "Grab & Go"
         }
       ]
     },
