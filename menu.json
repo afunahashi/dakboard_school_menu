@@ -1,11 +1,11 @@
 {
-  "weekLabel": "Dec 7 – Dec 11, 2026",
-  "updatedAt": "2026-12-11T09:59:36.257365-05:00",
+  "weekLabel": "Dec 14 – Dec 18, 2026",
+  "updatedAt": "2026-12-12T04:29:57.246045-05:00",
   "days": [
     {
-      "iso": "2026-12-07",
+      "iso": "2026-12-14",
       "weekday": "MONDAY",
-      "displayDate": "Dec 7",
+      "displayDate": "Dec 14",
       "breakfast": [
         {
           "name": "Cheese Bosco Stick",
@@ -16,11 +16,11 @@
           "note": ""
         },
         {
-          "name": "French Toast Sticks",
+          "name": "Mini Maple Pancakes",
           "note": ""
         },
         {
-          "name": "Pumpkin Spice Parfait",
+          "name": "Peach Parfait",
           "note": ""
         }
       ],
@@ -30,34 +30,26 @@
           "note": ""
         },
         {
-          "name": "Garlic Bread",
+          "name": "Breakfast Maple Beligan Waffle",
           "note": ""
         },
         {
-          "name": "Grilled Cheese Sandwich",
+          "name": "Veggie Nuggets",
           "note": "Vegetarian"
         },
         {
           "name": "Crispy Chicken Caesar Salad",
           "note": "Grab & Go"
-        },
-        {
-          "name": "Pepperoni Pizza",
-          "note": "Grab & Go"
-        },
-        {
-          "name": "Four Cheese Pizza",
-          "note": "Grab & Go"
         }
       ]
     },
     {
-      "iso": "2026-12-08",
+      "iso": "2026-12-15",
       "weekday": "TUESDAY",
-      "displayDate": "Dec 8",
+      "displayDate": "Dec 15",
       "breakfast": [
         {
-          "name": "Maple Chicken Sausage & Pancake Sandwich",
+          "name": "Maple Chicken Sausage & Biscuit",
           "note": ""
         },
         {
@@ -65,33 +57,58 @@
           "note": ""
         },
         {
-          "name": "Pumpkin Spice Parfait",
+          "name": "Peach Parfait",
           "note": ""
         }
       ],
       "lunch": [
         {
-          "name": "Fajita Chicken",
+          "name": "Beef Grande Nachos",
           "note": ""
         },
         {
-          "name": "Spanish Brown Rice",
+          "name": "Cheese Nachos",
+          "note": "Vegetarian"
+        },
+        {
+          "name": "Beef Taco Salad",
+          "note": "Grab & Go"
+        }
+      ]
+    },
+    {
+      "iso": "2026-12-16",
+      "weekday": "WEDNESDAY",
+      "displayDate": "Dec 16",
+      "breakfast": [
+        {
+          "name": "Turkey Bacon, Egg & Cheese Bagel",
           "note": ""
         },
         {
-          "name": "Cheese Quesadilla",
+          "name": "Pumpkin Bread",
+          "note": ""
+        },
+        {
+          "name": "Peach Parfait",
+          "note": ""
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Orange Chicken",
+          "note": ""
+        },
+        {
+          "name": "Fried Rice",
+          "note": ""
+        },
+        {
+          "name": "Pizza Crunchers",
           "note": "Vegetarian"
         },
         {
-          "name": "Grilled Cheese Sandwich",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Chicken Tenders",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Garlic Bread",
+          "name": "Orange Veggie Nuggets",
           "note": "Vegetarian"
         },
         {
@@ -101,9 +118,9 @@
       ]
     },
     {
-      "iso": "2026-12-09",
-      "weekday": "WEDNESDAY",
-      "displayDate": "Dec 9",
+      "iso": "2026-12-17",
+      "weekday": "THURSDAY",
+      "displayDate": "Dec 17",
       "breakfast": [
         {
           "name": "Egg & Cheese Biscuit",
@@ -114,33 +131,21 @@
           "note": ""
         },
         {
-          "name": "Pumpkin Spice Parfait",
+          "name": "Peach Parfait",
           "note": ""
         }
       ],
       "lunch": [
         {
-          "name": "Alfredo Tortellini",
+          "name": "Meatballs in Marinara Sauce",
           "note": ""
         },
         {
-          "name": "Mini Corn Dogs",
+          "name": "Spaghetti",
           "note": ""
         },
         {
-          "name": "Garlic Bread",
-          "note": ""
-        },
-        {
-          "name": "Pizza Crunchers",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Cheese Quesadilla",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Sweet Plantains",
+          "name": "Breaded Mozzarella Cheese Sticks",
           "note": "Vegetarian"
         },
         {
@@ -150,77 +155,20 @@
       ]
     },
     {
-      "iso": "2026-12-10",
-      "weekday": "THURSDAY",
-      "displayDate": "Dec 10",
+      "iso": "2026-12-18",
+      "weekday": "FRIDAY",
+      "displayDate": "Dec 18",
       "breakfast": [
         {
           "name": "Bagel",
           "note": ""
         },
         {
-          "name": "Mini Maple Pancakes",
+          "name": "Freshly Baked Glazed Cinnamon Roll",
           "note": ""
         },
         {
-          "name": "Egg & Cheese Biscuit",
-          "note": ""
-        },
-        {
-          "name": "Breakfast Maple Beligan Waffle",
-          "note": ""
-        },
-        {
-          "name": "Pumpkin Spice Parfait",
-          "note": ""
-        }
-      ],
-      "lunch": [
-        {
-          "name": "Hot Wings",
-          "note": ""
-        },
-        {
-          "name": "BBQ Chicken Wings",
-          "note": ""
-        },
-        {
-          "name": "Garlic Bread",
-          "note": ""
-        },
-        {
-          "name": "BBQ Veggie Nuggets",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Mini Corn Dogs",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Pizza Crunchers",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Crispy Chicken Caesar Salad",
-          "note": "Grab & Go"
-        }
-      ]
-    },
-    {
-      "iso": "2026-12-11",
-      "weekday": "FRIDAY",
-      "displayDate": "Dec 11",
-      "breakfast": [
-        {
-          "name": "Breakfast Burrito",
-          "note": ""
-        },
-        {
-          "name": "Breakfast Maple Beligan Waffle",
-          "note": ""
-        },
-        {
-          "name": "Pumpkin Spice Parfait",
+          "name": "Peach Parfait",
           "note": ""
         }
       ],
