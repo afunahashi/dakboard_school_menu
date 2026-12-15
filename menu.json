@@ -1,6 +1,6 @@
 {
   "weekLabel": "Dec 14 – Dec 18, 2026",
-  "updatedAt": "2026-12-14T08:58:33.797861-05:00",
+  "updatedAt": "2026-12-15T08:53:06.235117-05:00",
   "days": [
     {
       "iso": "2026-12-14",
@@ -20,17 +20,25 @@
           "note": ""
         },
         {
+          "name": "Breakfast Maple Beligan Waffle",
+          "note": ""
+        },
+        {
           "name": "Peach Parfait",
           "note": ""
         }
       ],
       "lunch": [
         {
-          "name": "Chicken Tenders",
+          "name": "Mini Maple Pancakes",
           "note": ""
         },
         {
           "name": "Breakfast Maple Beligan Waffle",
+          "note": ""
+        },
+        {
+          "name": "Chicken Tenders",
           "note": ""
         },
         {
