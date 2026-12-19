@@ -1,243 +1,41 @@
 {
-  "weekLabel": "Dec 14 – Dec 18, 2026",
-  "updatedAt": "2026-12-18T16:56:40.552946-05:00",
+  "weekLabel": "Dec 21 – Dec 25, 2026",
+  "updatedAt": "2026-12-19T06:59:08.441636-05:00",
   "days": [
     {
-      "iso": "2026-12-14",
+      "iso": "2026-12-21",
       "weekday": "MONDAY",
-      "displayDate": "Dec 14",
-      "breakfast": [
-        {
-          "name": "Cheese Bosco Stick",
-          "note": ""
-        },
-        {
-          "name": "Pepperoni Bosco Stick",
-          "note": ""
-        },
-        {
-          "name": "Mini Maple Pancakes",
-          "note": ""
-        },
-        {
-          "name": "Breakfast Maple Beligan Waffle",
-          "note": ""
-        },
-        {
-          "name": "Peach Parfait",
-          "note": ""
-        }
-      ],
-      "lunch": [
-        {
-          "name": "Mini Maple Pancakes",
-          "note": ""
-        },
-        {
-          "name": "Breakfast Maple Beligan Waffle",
-          "note": ""
-        },
-        {
-          "name": "Chicken Tenders",
-          "note": ""
-        },
-        {
-          "name": "Veggie Nuggets",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Crispy Chicken Caesar Salad",
-          "note": "Grab & Go"
-        }
-      ]
+      "displayDate": "Dec 21",
+      "breakfast": [],
+      "lunch": []
     },
     {
-      "iso": "2026-12-15",
+      "iso": "2026-12-22",
       "weekday": "TUESDAY",
-      "displayDate": "Dec 15",
-      "breakfast": [
-        {
-          "name": "Maple Chicken Sausage & Biscuit",
-          "note": ""
-        },
-        {
-          "name": "Apple Cinnamon Scone",
-          "note": ""
-        },
-        {
-          "name": "Peach Parfait",
-          "note": ""
-        }
-      ],
-      "lunch": [
-        {
-          "name": "Beef Grande Nachos",
-          "note": ""
-        },
-        {
-          "name": "Cheese Nachos",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Beef Taco Salad",
-          "note": "Grab & Go"
-        }
-      ]
+      "displayDate": "Dec 22",
+      "breakfast": [],
+      "lunch": []
     },
     {
-      "iso": "2026-12-16",
+      "iso": "2026-12-23",
       "weekday": "WEDNESDAY",
-      "displayDate": "Dec 16",
-      "breakfast": [
-        {
-          "name": "Turkey Bacon, Egg & Cheese Bagel",
-          "note": ""
-        },
-        {
-          "name": "Banana Bread",
-          "note": ""
-        },
-        {
-          "name": "Peach Parfait",
-          "note": ""
-        }
-      ],
-      "lunch": [
-        {
-          "name": "Orange Chicken",
-          "note": ""
-        },
-        {
-          "name": "Fried Rice",
-          "note": ""
-        },
-        {
-          "name": "Pizza Crunchers",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Beef Grande Nachos",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Orange Veggie Nuggets",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Crispy Chicken Caesar Salad",
-          "note": "Grab & Go"
-        }
-      ]
+      "displayDate": "Dec 23",
+      "breakfast": [],
+      "lunch": []
     },
     {
-      "iso": "2026-12-17",
+      "iso": "2026-12-24",
       "weekday": "THURSDAY",
-      "displayDate": "Dec 17",
-      "breakfast": [
-        {
-          "name": "Egg & Cheese Biscuit",
-          "note": ""
-        },
-        {
-          "name": "Breakfast Maple Beligan Waffle",
-          "note": ""
-        },
-        {
-          "name": "Peach Parfait",
-          "note": ""
-        }
-      ],
-      "lunch": [
-        {
-          "name": "Meatballs in Marinara Sauce",
-          "note": ""
-        },
-        {
-          "name": "Spaghetti",
-          "note": ""
-        },
-        {
-          "name": "Breaded Mozzarella Cheese Sticks",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Crispy Chicken Caesar Salad",
-          "note": "Grab & Go"
-        },
-        {
-          "name": "Popcorn Chicken",
-          "note": "Grab & Go"
-        },
-        {
-          "name": "Veggie Nuggets",
-          "note": "Grab & Go"
-        },
-        {
-          "name": "Fried Rice",
-          "note": "Grab & Go"
-        }
-      ]
+      "displayDate": "Dec 24",
+      "breakfast": [],
+      "lunch": []
     },
     {
-      "iso": "2026-12-18",
+      "iso": "2026-12-25",
       "weekday": "FRIDAY",
-      "displayDate": "Dec 18",
-      "breakfast": [
-        {
-          "name": "Bagel",
-          "note": ""
-        },
-        {
-          "name": "Freshly Baked Glazed Cinnamon Roll",
-          "note": ""
-        },
-        {
-          "name": "Peach Parfait",
-          "note": ""
-        }
-      ],
-      "lunch": [
-        {
-          "name": "Pepperoni Pizza",
-          "note": ""
-        },
-        {
-          "name": "Four Cheese Pizza",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Breaded Mozzarella Cheese Sticks",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Beef Meatballs",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Spaghetti",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Green Beans Cut, Frozen",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Roasted Broccoli",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Baby Carrots",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Side Caesar Salad",
-          "note": "Vegetarian"
-        },
-        {
-          "name": "Crispy Chicken Caesar Salad",
-          "note": "Grab & Go"
-        }
-      ]
+      "displayDate": "Dec 25",
+      "breakfast": [],
+      "lunch": []
     }
   ]
 }
