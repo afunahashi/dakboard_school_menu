@@ -1,41 +1,151 @@
 {
-  "weekLabel": "Dec 28 – Jan 1, 2027",
-  "updatedAt": "2027-01-01T14:48:38.941450-05:00",
+  "weekLabel": "Jan 4 – Jan 8, 2027",
+  "updatedAt": "2027-01-02T01:04:19.636557-05:00",
   "days": [
     {
-      "iso": "2026-12-28",
+      "iso": "2027-01-04",
       "weekday": "MONDAY",
-      "displayDate": "Dec 28",
-      "breakfast": [],
-      "lunch": []
+      "displayDate": "Jan 4",
+      "breakfast": [
+        {
+          "name": "Cheese Bosco Stick",
+          "note": ""
+        },
+        {
+          "name": "Pepperoni Bosco Stick",
+          "note": ""
+        },
+        {
+          "name": "Mini Maple Pancakes",
+          "note": ""
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Chicken Tenders",
+          "note": ""
+        },
+        {
+          "name": "Breakfast Maple Beligan Waffle",
+          "note": ""
+        },
+        {
+          "name": "Veggie Nuggets",
+          "note": "Vegetarian"
+        }
+      ]
     },
     {
-      "iso": "2026-12-29",
+      "iso": "2027-01-05",
       "weekday": "TUESDAY",
-      "displayDate": "Dec 29",
-      "breakfast": [],
-      "lunch": []
+      "displayDate": "Jan 5",
+      "breakfast": [
+        {
+          "name": "Maple Chicken Sausage & Biscuit",
+          "note": ""
+        },
+        {
+          "name": "Apple Cinnamon Scone",
+          "note": ""
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Beef Grande Nachos",
+          "note": ""
+        },
+        {
+          "name": "Cheese Nachos",
+          "note": "Vegetarian"
+        }
+      ]
     },
     {
-      "iso": "2026-12-30",
+      "iso": "2027-01-06",
       "weekday": "WEDNESDAY",
-      "displayDate": "Dec 30",
-      "breakfast": [],
-      "lunch": []
+      "displayDate": "Jan 6",
+      "breakfast": [
+        {
+          "name": "Turkey Bacon, Egg & Cheese Bagel",
+          "note": ""
+        },
+        {
+          "name": "Banana Bread",
+          "note": ""
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Orange Chicken",
+          "note": ""
+        },
+        {
+          "name": "Fried Rice",
+          "note": ""
+        },
+        {
+          "name": "Pizza Crunchers",
+          "note": "Vegetarian"
+        },
+        {
+          "name": "Orange Veggie Nuggets",
+          "note": "Vegetarian"
+        }
+      ]
     },
     {
-      "iso": "2026-12-31",
+      "iso": "2027-01-07",
       "weekday": "THURSDAY",
-      "displayDate": "Dec 31",
-      "breakfast": [],
-      "lunch": []
+      "displayDate": "Jan 7",
+      "breakfast": [
+        {
+          "name": "Egg & Cheese Biscuit",
+          "note": ""
+        },
+        {
+          "name": "Breakfast Maple Beligan Waffle",
+          "note": ""
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Meatball Sub",
+          "note": ""
+        },
+        {
+          "name": "Breaded Mozzarella Cheese Sticks",
+          "note": "Vegetarian"
+        }
+      ]
     },
     {
-      "iso": "2027-01-01",
+      "iso": "2027-01-08",
       "weekday": "FRIDAY",
-      "displayDate": "Jan 1",
-      "breakfast": [],
-      "lunch": []
+      "displayDate": "Jan 8",
+      "breakfast": [
+        {
+          "name": "Bagel",
+          "note": ""
+        },
+        {
+          "name": "Freshly Baked Glazed Cinnamon Roll",
+          "note": ""
+        }
+      ],
+      "lunch": [
+        {
+          "name": "Pepperoni Pizza",
+          "note": ""
+        },
+        {
+          "name": "Four Cheese Pizza",
+          "note": "Vegetarian"
+        },
+        {
+          "name": "Crispy Chicken Caesar Salad",
+          "note": "Grab & Go"
+        }
+      ]
     }
   ]
 }
